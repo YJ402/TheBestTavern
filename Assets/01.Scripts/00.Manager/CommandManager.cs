@@ -76,7 +76,7 @@ public class CommandManager : MonoSingleton<CommandManager>
             }
             catch (Exception e)
             {
-                Debug.LogError($"{i}번째 명령(우선순위: {commands[i].Priority})이 예외를 반환");
+                Debug.LogError($"command at index({i}), priority({commands[i].Priority}) command threw an exception.");
                 Debug.LogException(e);
             }
         }
