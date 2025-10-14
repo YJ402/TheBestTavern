@@ -11,7 +11,7 @@ using static UnityEditor.Progress;
 [CreateAssetMenu(fileName = "TutorialContainer", menuName = "SOcontainer/new TutorialContainer")]
 public class TutorialContainer : SheetDataReaderBase
 {
-    [field: SerializeField] List<TtrStepDef> stepDefs = new();
+    [field: SerializeField] public List<TtrStepDef> stepDefs = new();
     [SerializeField] ObjectivesContainer objectivesContainer;
 
     TtrStepDef stepDef;

@@ -29,7 +29,9 @@ public class TutorialManager : MonoSingleton<TutorialManager>
 
 
         //튜토리얼 단계 SO 불러오기.
-        List<TtrStepDef> stepDefs = await AddressablesLoader.Instance.AddressablesListLoadFromLabelAsync<TtrStepDef>("TutorialSteps");
+        //List<TtrStepDef> stepDefs = await AddressablesLoader.Instance.AddressablesListLoadFromLabelAsync<TtrStepDef>("TutorialSteps"); // 구글 시트 연동 이전
+        TutorialContainer tutorialContainer = await AddressablesLoader.Instance.AddressablesLoadAsync<TutorialContainer>("TutorialContainer.SO");
+        List<TtrStepDef>  stepDefs = tutorialContainer.stepDefs;
 
         foreach (var stepDef in stepDefs)
         {

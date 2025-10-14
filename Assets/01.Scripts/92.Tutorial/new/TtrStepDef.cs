@@ -2,8 +2,9 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "TutorialStep", menuName = "Turotial/NewTutorial")]
-public class TtrStepDef : ScriptableObject
+//[CreateAssetMenu(fileName = "TutorialStep", menuName = "Turotial/NewTutorial")]
+[Serializable]
+public class TtrStepDef
 {
 
     [field: SerializeField] public int TutorialStepID { get; set; }
